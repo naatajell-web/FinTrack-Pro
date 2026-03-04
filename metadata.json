@@ -1,0 +1,5 @@
+{
+  "name": "FinTrack Pro",
+  "description": "A professional personal finance tracker with Supabase integration and PDF export.",
+  "requestFramePermissions": []
+}
